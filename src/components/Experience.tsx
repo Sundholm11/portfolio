@@ -47,16 +47,18 @@ const Experience: React.FC = () => {
 				<ul className="expUl">
 					<li>
 						<p>University of Turku</p>
+						<p>Master of Science</p>
+						<p>Software Engineering</p>
+						<p>2023 - 2026</p>
+					</li>
+					<li>
+						<p>University of Turku</p>
 						<p>Bachelor of Science</p>
-						<p>2018 - present</p>
+						<p>Computer Science</p>
+						<p>2018 - 2023</p>
 					</li>
 					<li>
 						<p>Forssa Upper Secondary</p>
-						<p>2015 - 2017</p>
-					</li>
-					<li>
-						<p>Elementary School</p>
-						<p>2005 - 2015</p>
 					</li>
 				</ul>
 			</div>
@@ -75,7 +77,7 @@ const Experience: React.FC = () => {
 					</li>
 					<li>
 						<p>Autokeidas Forssa</p>
-						<p>Cashier / Veikkaus / Toto</p>
+						<p>Cashier</p>
 						<p>Summer 2018</p>
 					</li>
 					<li>
