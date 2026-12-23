@@ -25,39 +25,91 @@ interface Link {
 const initialProjects = [
 	{
 		id: 0,
+		name: "ATK-YTP 2026",
+		active: true,
+		description: [
+			<p>
+				Event page for ATK-YTP 2026: event info, programme details, map and other funny things.
+			</p>,
+			<p>
+				Astro.js + Vue front, styling with Github Copilot. Map component with Vue Leaflet.
+			</p>,
+		],
+		links: [
+			{ name: "Github", url: "https://github.com/Sundholm11/atk-ytp26" },
+		]
+	},
+	{
+		id: 1,
+		name: "HybridiSpeksi 2024",
+		active: false,
+		description: [
+			<p>
+				Event page for HybridiSpeksi 2024 production. HybridiSpeksi is impro theater group for Natural- and Tech Science students.
+			</p>,
+			<p>
+				Svelte frontend, Wordpress CMS, GraphQL to get the content from CMS. My responsibilities included setting up the GraphQL
+				to dynamically retrieve and display content from CMS, so the page content could be completely edited and created in the
+				Wordpress.
+			</p>,
+		],
+		links: [
+			{ name: "Github", url: "https://github.com/HybridiSpeksi/hs-2024" },
+		]
+	},
+	{
+		id: 2,
 		name: "Chat-app",
 		bgImg: chatappBackground,
-		active: true,
+		active: false,
 		description: [
 			<p>
 				Fully functional chat-app. Connect with friends, send and receive messages in real time.
 				Chat history available for those who connect later.
 			</p>,
 			<p>
-				<span style={{ color: "darkcyan" }}>React</span> frontside, followed very quickly with <span style={{ color: "#764abc" }}>Redux</span> infused state containment. 
-				Backend on <span style={{ color: "#026e00" }}>Node.js</span> with <span style={{ color: "#259dff" }}>Express</span> framework - connected to a <span style={{ color: "#026e00" }}>Mongo</span> database. 
-				Hot calls through the line handled by <span style={{ color: "#616161" }}>Socket.io</span>,
-				whilst everything visually astonishing is provided by <span style={{ color: "darkcyan" }}>Semantic UI</span>
+				<span style={{ color: "darkcyan" }}>React</span> front with <span style={{ color: "#764abc" }}>Redux</span> state management,
+				Node.js <span style={{ color: "#259dff" }}>Express</span> backend connected to <span style={{ color: "#026e00" }}>Mongo DB</span>.
+				Connection between clients set up with <span style={{ color: "#616161" }}>Socket.io</span>.
+				Styling with <span style={{ color: "darkcyan" }}>Semantic UI</span> components.
 			</p>,
 		],
 		links: [
 			{ name: "Github", url: "https://github.com/Sundholm11/chat-app" },
-			{ name: "Render/Deploy", url: "https://chat-app-ovoq.onrender.com/" }
+			//{ name: "Render/Deploy", url: "https://chat-app-ovoq.onrender.com/" }
+		]
+	},
+		{
+		id: 3,
+		name: "Sportscalendar",
+		bgImg: sportsBackground,
+		active: false,
+		description: [
+			<p>
+				Calendar to quickly view CampusSport gym activity.
+			</p>,
+			<p>
+				<span style={{ color: "#41b883" }}>Vue</span> frontend, <span style={{ color: "#259dff" }}>Express</span> backend
+				with custom built webscrapers for gym data.
+			</p>
+		],
+		links: [
+			{ name: "Github", url: "https://github.com/Sundholm11/sportscalendar"},
+			{ name: "Live", url: "https://sportscalendar.onrender.com" }
 		]
 	},
 	{
-		id: 1,
+		id: 4,
 		name: "Fullstackopen 2019",
 		bgImg: fullstackBackground,
 		active: false, 
 		description: [
 			<p>
-				Fullstackopen 2019, organized by the University of Helsinki, featuring a deep dive on modern web-development. The course covered a plenty of tips and topics, and also gave a very comprehensive guide 
-				on <span style={{ color: "darkcyan" }}>React</span> based web-application development
+				Fullstackopen 2019 class material. Course organized by University of Helsinki features a deep dive on modern web-development.
 			</p>,
 			<p>
-				During the fullstackopen, I got familiar with techniques and libraries such as <span style={{ color: "darkcyan" }}>React</span>, <span style={{ color: "#764abc" }}>Redux</span>, <span style={{ color: "#026e00" }}>Node.js</span> with <span style={{ color: "#259dff" }}>Express</span> based 
-				backend development, and how to handle it with <span style={{ color: "#026e00" }}>Mongo DB</span>
+				Frameworks and libraries such as <span style={{ color: "darkcyan" }}>React</span>, <span style={{ color: "#764abc" }}>Redux</span>, <span style={{ color: "#026e00" }}>Node.js</span> with <span style={{ color: "#259dff" }}>Express</span> and <span style={{ color: "#026e00" }}>Mongo DB</span> were
+				thoroughly introduced during the course.
 			</p>
 		],
 		links: [
@@ -65,20 +117,20 @@ const initialProjects = [
 		]
 	},
 	{
-		id: 2,
+		id: 5,
 		name: "Ilmot-plaseeraus",
 		bgImg: ilmoplaseBackground,
 		active: false,
 		description: [
 			<p>
-				Ilmot-plaseeraus is an automated seating generator for mainly sitz events - but cannot see a reason why one
-				couldn't use it for other events as well with a little fine tuning.
+				Ilmot-plaseeraus is an automated seating generator for Finnish sitz type of events.
+				The placing algorithm will receive a list of persons with wishes and returns a ready made seating order for them.
+				Algorithm takes into account seating wishes for friends, and tries to fill with old style male-female order as well.
 			</p>,
 			<p>
-				The placing algorithm, mostly created by my partner, will receive a list of persons,
-				and return them in a sorted order for tables - taking things such as genders and friends to account.
-				My main responsibility was to create a GUI, which would allow us to present the functionality 
-				visually for the others. For the GUI, I used <span style={{ color: "#4682b4" }}>Python</span> with tkinter.
+				Responsible for creating a GUI for presentation. GUI was made
+				with <span style={{ color: "#4682b4" }}>Python</span> tkinter.
+				The program also allows for Excel (.xlsx) export.
 			</p>
 		],
 		links: [
@@ -86,43 +138,23 @@ const initialProjects = [
 		]
 	},
 	{
-		id: 3,
+		id: 6,
 		name: "Portfolio-page",
 		bgImg: portfolioBackground,
 		active: false,
 		description: [
 			<p>
-				Created after I was done with the chat-app, I really felt like trying to make that own little room for myself and my projects.
+				First dip to try out TypeScript.
 			</p>,
 			<p>
-				For my own homepages, I wanted to make it all from bottom to the top, out of scratch. I thought about familiarizing myself with <span style={{ color: "darkcyan" }}>TypeScript</span> version 
-				of <span style={{ color: "darkcyan" }}>React</span> for the portfolio page, but turns out the most time consuming task would be
-				thinking the visual layout of the page, and getting to know <span style={{ color: "#764abc" }}>CSS</span>.
+				Made with TypeScript <span style={{ color: "darkcyan" }}>React</span> and
+				custom <span style={{ color: "#be4080" }}>SCSS</span> styling.
 			</p>
 		],
 		links: [
 			{ name: "Github", url: "https://github.com/Sundholm11/portfolio"}
 		]
 	},
-	{
-		id: 4,
-		name: "Sportscalendar",
-		bgImg: sportsBackground,
-		active: false,
-		description: [
-			<p>
-				Sportscalendar provides quick and easy view over daily sports activies around CampusSports' gyms and halls.
-			</p>,
-			<p>
-				My first project that is using the magics of <span style={{ color: "#41b883" }}>Vue</span> for the frontend. Backend is mostly just a quick <span style={{ color: "#259dff" }}>Express</span> fuelled API, responsible for
-				making the retrieving requests for my custom built webscrapers
-			</p>
-		],
-		links: [
-			{ name: "Github", url: "https://github.com/Sundholm11/sportscalendar"},
-			{ name: "Render/Deploy", url: "https://sports-calendar.onrender.com/" }
-		]
-	}
 ]
 
 const Projects: React.FC = () => {
