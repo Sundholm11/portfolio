@@ -179,11 +179,10 @@ const Projects: React.FC = () => {
 	}
 
 	return (
-		<div id="projects" className="mainContainer" style={{ backgroundColor: "#f8f8f8" }}>
-			<div className="projectsLeftContainer">
+		<div id="projects" className="mainContainer" style={{ backgroundColor: "#f3f3f3" }}>
+			<div className="projectsLeftContainer childContainer">
 				<ul>
 					<h2>Projects</h2>
-					<hr/>
 					{projects.map( (project: any) =>
 					<li key={project.id}
 						value={project.id}
@@ -193,7 +192,7 @@ const Projects: React.FC = () => {
 					</li>)}
 				</ul>
 			</div>
-			<div className="projectsRightContainer">
+			<div className="projectsRightContainer childContainer">
 				<div className="focusedProject">
 					<h2>{focusedProject?.name}</h2>
 					{focusedProject?.description?.map(part => {
@@ -208,7 +207,7 @@ const Projects: React.FC = () => {
 							<a key={Math.random() * 1000} href={`${link.url}`}>{link.name}</a>
 						)})}
 				</div>
-				<div className="backgroundProject" style={{ backgroundImage: `url(${focusedProject?.bgImg})` }} />
+				{/*<div className="backgroundProject" style={{ backgroundImage: `url(${focusedProject?.bgImg})` }} />*/}
 			</div>
 		</div>
 	)

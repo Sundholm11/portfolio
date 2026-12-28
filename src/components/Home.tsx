@@ -3,7 +3,9 @@ import '@styles/App.scss'
 const Home: React.FC = () => {
 	return (
 		<div id="home" className="homeContainer">
-			<div className="typewriteContainer"><h1 className="typewriter">Daniel's Portfolio page</h1></div>
+			<div className="typewriteContainer">
+				<h1 className="typewriter">Daniel Sundholm | Portfolio</h1>
+			</div>
 		</div>
 	)
 }

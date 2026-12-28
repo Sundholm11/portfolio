@@ -15,7 +15,7 @@ const App: React.FC = () => {
 			<AboutMe />
 			<Projects />
 			<Experience />
-			<Contact />
+			{/*<Contact />*/}
 		</div>
 	)
 }

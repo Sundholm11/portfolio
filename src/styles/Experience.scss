@@ -1,19 +1,10 @@
 div.expContainer {
-	float: left;
-	width: 32%;
-	margin-left: 1%;
+    width: 280px;
 
     p {
         padding: 3px 5px;
         margin: 0;
         text-align: left;
-    }
-    
-    h2 {
-        margin: 5% 0 5%;
-        padding-right: 60%;
-        font-size: 200%;
-        font-weight: lighter;
     }
 
     ul.expUl {
@@ -68,15 +59,4 @@ div.expContainer {
         }
         
     }
-}
-
-@media only screen and (max-width: 700px) {
-	/* For mobile phones: */
-	div.expContainer {
-        float: none;
-		width: 100%;
-		margin: 0;
-		margin-bottom: 40px;
-
-	}
 }

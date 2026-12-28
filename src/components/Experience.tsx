@@ -42,7 +42,7 @@ const Experience: React.FC = () => {
 
 	return (
 		<div id="experience" className="mainContainer">
-			<div className="expContainer">
+			<div className="expContainer childContainer">
 				<h2>Education</h2>
 				<ul className="expUl">
 					<li>
@@ -62,7 +62,7 @@ const Experience: React.FC = () => {
 					</li>
 				</ul>
 			</div>
-			<div className="expContainer">
+			<div className="expContainer childContainer">
 				<h2>Experience</h2>
 				<ul className="expUl">
 					<li>
@@ -87,6 +87,7 @@ const Experience: React.FC = () => {
 					</li>
 				</ul>
 			</div>
+			{/*
 			<div className="expContainer">
 				<h2>Skills</h2>
 				<ul className="skillView">
@@ -115,6 +116,7 @@ const Experience: React.FC = () => {
 					))}
 				</ul> }
 			</div>
+			*/}
 		</div>
 	)
 }

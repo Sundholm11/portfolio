@@ -3,7 +3,8 @@ ul.navBar {
 	background-color: rgb(27, 28, 29);
 	margin: 0;
 	padding: 0;
-	position: fixed;
+	position: sticky;
+    top: 0;
 	width: 100%;
 	z-index: 1;
 
@@ -34,7 +35,6 @@ ul.navBar {
 @media only screen and (max-width: 700px) {
 	/* For mobile phones: */
 	ul.navBar {
-		position: absolute;
 
         li {
             display: inline-block;
