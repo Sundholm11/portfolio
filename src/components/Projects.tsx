@@ -94,7 +94,7 @@ const initialProjects = [
 		],
 		links: [
 			{ name: "Github", url: "https://github.com/Sundholm11/sportscalendar"},
-			{ name: "Live", url: "https://sportscalendar.onrender.com" }
+			{ name: "Deploy", url: "https://sportscalendar.onrender.com" }
 		]
 	},
 	{
@@ -182,29 +182,27 @@ const Projects: React.FC = () => {
 			<div className="projectsLeftContainer childContainer">
 				<ul>
 					<h2>Projects</h2>
-					{projects.map( (project: any) =>
-					<li key={project.id}
-						value={project.id}
-						onClick={handleProjectChange}>
-							{project.name}
-							{project.active ? <div className="triangleRight"></div> : null}
-					</li>)}
+					{projects.map((project: Project) => (
+						<li key={project.id} value={project.id} onClick={handleProjectChange}>
+							{project.name}{project.active ? <div className="triangleRight"></div> : null}
+						</li>
+					))}
 				</ul>
 			</div>
 			<div className="projectsRightContainer childContainer">
 				<div className="focusedProject">
 					<h2>{focusedProject?.name}</h2>
-					{focusedProject?.description?.map(part => {
-						return (
-							<div key={Math.random() * 1000}>
-								{ part }
-								<br/>
-							</div>
-						)})}
-					{focusedProject?.links?.map(link => {
-						return (
-							<a key={Math.random() * 1000} href={`${link.url}`}>{link.name}</a>
-						)})}
+					{focusedProject?.description?.map((part, index) => (
+						<div key={index}>
+							{part}
+							<br/>
+						</div>
+					))}
+					<div className="projectLinks">
+						{focusedProject?.links?.map((link, index) => (
+							<a key={index} href={link.url}>{link.name}</a>
+						))}
+					</div>
 				</div>
 				{/*<div className="backgroundProject" style={{ backgroundImage: `url(${focusedProject?.bgImg})` }} />*/}
 			</div>
