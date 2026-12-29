@@ -32,7 +32,7 @@ const initialProjects = [
 				Event page for ATK-YTP 2026: event info, programme details, map and other funny things.
 			</p>,
 			<p>
-				Astro.js + Vue front, styling with Github Copilot. Map component with Vue Leaflet.
+				<span style={{ color: "#5819a6" }}>Astro.js</span> with <span style={{ color: "#41b883" }}>Vue</span>, styling with CSS with GPT Sol and Luna assistance. Map component with Vue Leaflet.
 			</p>,
 		],
 		links: [
@@ -48,9 +48,8 @@ const initialProjects = [
 				Event page for HybridiSpeksi 2024 production. HybridiSpeksi is impro theater group for Natural- and Tech Science students.
 			</p>,
 			<p>
-				Svelte frontend, Wordpress CMS, GraphQL to get the content from CMS. My responsibilities included setting up the GraphQL
-				to dynamically retrieve and display content from CMS, so the page content could be completely edited and created in the
-				Wordpress.
+				<span style={{ color: "#e0490a" }}>Svelte</span> frontend with <span style={{ color: "#dd0e80" }}>GraphQL</span> wired to get the content from <span style={{ color: "#3859e6" }}>Wordpress</span> CMS.
+				My responsibilities included setting up the GraphQL to dynamically retrieve and display content from CMS, so the page content could be completely edited and created in the Wordpress.
 			</p>,
 		],
 		links: [
