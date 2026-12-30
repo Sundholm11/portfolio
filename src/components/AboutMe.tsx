@@ -2,10 +2,9 @@ import profilePic from '@images/profilePicture.jpg'
 import '@styles/AboutMe.scss'
 
 const AboutMe: React.FC = () => {
-
-	return (
-		<div id="aboutme" className="mainContainer">
-			<div className="aboutLeftContainer childContainer">
+  return (
+    <div id="aboutme" className="mainContainer">
+      <div className="aboutLeftContainer childContainer">
         <img src={profilePic} alt="Daniel's face profile"/>
       </div>
       <div className="aboutRightContainer childContainer">
@@ -18,8 +17,8 @@ const AboutMe: React.FC = () => {
           Contact: daniel.sundholm[at]hotmail.fi
         </p>
       </div>
-		</div>
-	)
+    </div>
+  )
 }
 
 export default AboutMe

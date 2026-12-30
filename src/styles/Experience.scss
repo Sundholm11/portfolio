@@ -1,60 +1,21 @@
 div.expContainer {
-    p {
-        padding: 3px 5px;
-        margin: 0;
-        text-align: left;
+  p {
+    padding: 3px 5px;
+    margin: 0;
+    text-align: left;
+  }
+
+  ul.expUl {
+    padding: 0 3%;
+    margin: 0;
+    list-style-type: none;
+    border-left: 1px solid;
+    border-color: gray;
+
+    li {
+      margin: 15px 0;
+      padding: 15px 0;
     }
+  }
 
-    ul.expUl {
-        padding: 0 3%;
-        margin: 0;
-        list-style-type: none;
-        border-left: 1px solid;
-        border-color: gray;
-
-        li {
-            margin: 15px 0;
-            padding: 15px 0;
-        }
-        
-    }
-
-    ul.skillView {
-        list-style: none;
-        margin: 0;
-        padding: 0;
-        text-align: left;
-
-        li {
-            display: inline-block;
-            margin: 0px 10px;
-            border-bottom: solid 1px white;
-
-            &:hover {
-                cursor: pointer;
-                border-bottom: solid 1px;
-            }
-        }
-    }
-
-    ul.meter {
-        padding: 0;
-        list-style-type: none;
-
-        li {
-            height: 8px;
-            border: solid 1.2px;
-            border-color: rgb(50, 50, 50);
-            border-radius: 12px;
-            padding: 10px;
-            margin-bottom: 5%;
-
-            span {
-                display: block;
-                border-radius: 12px;
-                height: 100%;
-            }
-        }
-        
-    }
 }
